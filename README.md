@@ -61,21 +61,21 @@ Ultimately, 6 numerical and 5 categorical features were selected.
 2 models (v1 and v2) were created for both K-means clustering and GMM. v1 has 5 categorical features while v2 only has 1 categorical feature - country.
 
 #### **K-Means Clustering**
-![alt text](<K-means cluster results.png>)
+![alt text](<images/K-means cluster results.png>)
 K-Means v2 model was selected.
 
-![alt text](<K-means cluster v2.png>)
-![alt text](<K-means cluster v2 insights.png>)
+![alt text](<images/K-means cluster v2.png>)
+![alt text](<images/K-means cluster v2 insights.png>)
 - Cluster 0 = Loyal big spenders
 - Cluster 1 = Dormant affluent spenders
 - Cluster 2 = New high-value spenders
 
 #### **GMM**
-![alt text](<GMM cluster results.png>)
+![alt text](<images/GMM cluster results.png>)
 GMM v2 model was selected.
 
-![alt text](<GMM cluster v2.png>)
-![alt text](<GMM cluster v2 insights.png>)
+![alt text](<images/GMM cluster v2.png>)
+![alt text](<images/GMM cluster v2 insights.png>)
 - Cluster 0 = Loyal big spenders
 - Cluster 1 = Active mid spenders
 - Cluster 2 = Occasional shoppers
@@ -83,8 +83,8 @@ GMM v2 model was selected.
 
 ### 4) Recommendation Engine Development
 
-![alt text](approach_ai_recommendation.png)
-![alt text](approach_ai_recommendation_2.png)
+![alt text](images/approach_ai_recommendation.png)
+![alt text](images/approach_ai_recommendation_2.png)
 
 To develop the recommendation system, four different scores were computed to capture multiple dimensions of customer-product relationships.
 
@@ -95,19 +95,19 @@ All four scores were combined into a weighted, final recommendation score for ea
 ## 📊 Tableau Dashboard
 
 ### Customer clusters dashboard (for marketing team)
-![alt text](<Cust Seg Dashboard_1.png>)
-![alt text](<Cust Seg Dashboard_2-1.png>)
+![alt text](<images/Cust Seg Dashboard_1.png>)
+![alt text](<images/Cust Seg Dashboard_2.png>)
 
 ### Products dashboard (for product & eCommerce teams)
-![alt text](<Products Dashboard_1.png>)
-![alt text](<Products Dashboard_2.png>)
+![alt text](<images/Products Dashboard_1.png>)
+![alt text](<images/Products Dashboard_2.png>)
 
 ### Overall recommendation dashboard (for all stakeholders & management)
-![alt text](<Overall Recommendation Dashboard .png>)
+![alt text](<images/Overall Recommendation Dashboard .png>)
 
 ## 📄 Conclusion & Insights
 
-![alt text](results_ai_recommendation_2.png)
+![alt text](images/results_ai_recommendation_2.png)
 
 gmm_v2 with the finetuned weightages have the best Precision@5 and Recall@5 scores of 23.93% and 87.46% respectively. Soft clustering (GMM) outperforms hard clustering (K-Means) for Tiva, the fashion eCommerce store even though silhouette score for K-Means is much higher.
 
